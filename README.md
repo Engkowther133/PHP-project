@@ -44,15 +44,6 @@ Web Application Development — PHP & MySQL
 
 This application gives the university registrar a private workspace to maintain students, departments, courses, enrollments, user accounts and public website content. Visitors can read published pages and academic information. Students can request a portal account and view their account once an administrator activates it. Portal accounts and academic student records are maintained separately.
 
-## Group members
-
-| Full name | Student ID |
-| --- | --- |
-| [Enter group member name] | [Enter student ID] |
-| [Enter group member name] | [Enter student ID] |
-
-Add or remove rows to match your group before submitting.
-
 ## Requirements
 
 - PHP 8.1 or later with PDO MySQL, mbstring and sessions.
@@ -117,7 +108,7 @@ An enrollment is unique per student, course, academic year and semester. The dat
 | public/login.php, logout.php, forgot-password.php | Authentication and recovery |
 | public/dashboard.php, manage.php | Protected dashboard and record administration |
 | public/style.css, app.js | Shared responsive stylesheet and inactivity prompt |
-| app/pdo-client.php | PDO database connection and prepared-query helper |
+| app/helpers.php | PDO database connection and prepared-query helper |
 | app/auth.php, bootstrap.php | Authentication, session timeout and request setup |
 | app/forms.php, views.php, modules.php | Validation, shared layout and CRUD definitions |
 | database/schema.sql, seed.sql | Database tables and sample content |
@@ -133,4 +124,4 @@ An enrollment is unique per student, course, academic year and semester. The dat
 
 ## Submission
 
-The coursework brief gives **30 December 2026** as the submission deadline and **2 January 2027** as the presentation date. Complete the group member table, upload the complete project folder to GitHub and submit the repository link through your class Google Classroom. Keep the local database configuration, administrator password and recovery codes private.
+The coursework brief gives **30 December 2026** as the submission deadline and **2 January 2027** as the presentation date. Submit this repository link through your class Google Classroom. Keep the local database configuration, administrator password and recovery codes private.
